@@ -1,0 +1,21 @@
+.contoner{
+display: grid;
+background-color: rgb(165, 170, 170);
+padding: 40px;
+
+grid-template-columns: 75px 75px 75px  ;
+grid-template-rows: 50px 50px 50px ; 
+grid-gap: 20px;
+border-radius: 3%;
+
+}
+.contoner div{
+ 
+background-color: #f6efef;
+  border: 1px solid black;
+  padding: 5px;
+  font-size: 30px;
+  text-align: center;
+
+border-radius: 10%;
+}
